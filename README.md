@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  🌐 <strong>Buka WebGIS (Posit) :</strong> <code>&lt;ISI_LINK_POSIT_DI_SINI&gt;</code><br>
+  🌐 <strong>Buka WebGIS (Posit) :</strong> <code>&lt;(https://azelsva-geomedicsurabaya.share.connect.posit.cloud/)&gt;</code><br>
   📘 <a href="./PANDUAN_LAYANAN.md">Panduan Layanan WMS/WFS & API</a> &nbsp;•&nbsp;
   🗂️ <a href="https://github.com/azelsva/GeomedicSurabayaWebGIS">Repositori Data & Script</a>
 </p>
