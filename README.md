@@ -104,7 +104,7 @@ SHINY FOR PHYTON_V2/
 ### 1. Pilihan Basemap (4 Layer Peta Dasar)
 | **Esri Street Map** | **Esri World Imagery** | **OpenStreetMap** | **OpenTopoMap** |
 |---|---|---|---|
-| <img width="1533" height="773" alt="image" src="https://github.com/user-attachments/assets/a1b7f311-ba5e-43ee-91b8-45ed49ecb508" > | <img width="1532" height="781" alt="image" src="https://github.com/user-attachments/assets/38510f3a-4481-4aca-ad8b-b4df9a40e26b" > | <img width="1535" height="777" alt="image" src="https://github.com/user-attachments/assets/8efd0b3d-acb2-4c2d-9336-3615cb5bffc9" > |<img width="1533" height="777" alt="image" src="https://github.com/user-attachments/assets/24e51f4f-8332-4fe6-893f-2baeaed4ba72" > |
+| <img width="1533" height="777" alt="image" src="https://github.com/user-attachments/assets/a1b7f311-ba5e-43ee-91b8-45ed49ecb508" > | <img width="1533" height="777" alt="image" src="https://github.com/user-attachments/assets/38510f3a-4481-4aca-ad8b-b4df9a40e26b" > | <img width="1533" height="777" alt="image" src="https://github.com/user-attachments/assets/8efd0b3d-acb2-4c2d-9336-3615cb5bffc9" > |<img width="1533" height="777" alt="image" src="https://github.com/user-attachments/assets/24e51f4f-8332-4fe6-893f-2baeaed4ba72" > |
 
 ### 2. Rute Layanan Kesehatan & Deteksi Bottleneck Rel KA 
 <img width="1535" height="775" alt="image" src="https://github.com/user-attachments/assets/7647d2ee-2885-4587-be4e-aa9b8dc92552" />
