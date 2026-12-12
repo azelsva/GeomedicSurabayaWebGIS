@@ -87,8 +87,6 @@ SHINY FOR PHYTON_V2/
 
 ## 04. Tampilan Antarmuka (User Interface)
 
-> **Catatan:** Ganti placeholder gambar di bawah dengan *drag & drop* screenshot ke editor GitHub README (atau isi `src` dengan URL aset gambar).
-
 ### A. Mode Desktop
 <!-- Paste screenshot Mode Desktop di bawah ini -->
 <img width="1533" height="731" alt="image" src="https://github.com/user-attachments/assets/cbc7fa3d-7ff6-464f-918e-7cfbd3a8155f" />
@@ -109,29 +107,23 @@ SHINY FOR PHYTON_V2/
 | <img width="1533" height="773" alt="image" src="https://github.com/user-attachments/assets/a1b7f311-ba5e-43ee-91b8-45ed49ecb508" > | <img width="1532" height="781" alt="image" src="https://github.com/user-attachments/assets/38510f3a-4481-4aca-ad8b-b4df9a40e26b" > | <img width="1535" height="777" alt="image" src="https://github.com/user-attachments/assets/8efd0b3d-acb2-4c2d-9336-3615cb5bffc9" > |<img width="1533" height="777" alt="image" src="https://github.com/user-attachments/assets/24e51f4f-8332-4fe6-893f-2baeaed4ba72" > |
 
 ### 2. Rute Layanan Kesehatan & Deteksi Bottleneck Rel KA 
-<!-- Paste screenshot rute OSRM + bottleneck di bawah ini -->
 <img width="1535" height="775" alt="image" src="https://github.com/user-attachments/assets/7647d2ee-2885-4587-be4e-aa9b8dc92552" />
 <img width="1532" height="777" alt="image" src="https://github.com/user-attachments/assets/f8b800a1-bc35-4b66-b28f-02718701d6dc" />
 <img width="1535" height="777" alt="image" src="https://github.com/user-attachments/assets/e674b36d-48b2-4806-a482-8ac22789f888" />
 
 ### 3. Persebaran Layanan
-<!-- Paste screenshot Dashboard di bawah ini -->
 <img width="1533" height="775" alt="image" src="https://github.com/user-attachments/assets/bfcce123-f31b-4649-9a3b-d99515f6e4e0" />
 
 ### 4. Katalog Rumah Sakit Kementrian Kesehatan RI
-<!-- Paste screenshot Katalog RS di bawah ini -->
 <img width="1533" height="778" alt="image" src="https://github.com/user-attachments/assets/5a52c377-a16d-4c01-ba59-2bc3ca4b3814" />
 
 ### 5. Layanan OGC WMS / WFS
-<!-- Paste screenshot halaman WMS/WFS di bawah ini -->
 <img width="1530" height="777" alt="image" src="https://github.com/user-attachments/assets/058858a9-e9b3-4f1c-90c0-31f1ef5acb41" />
 
 ### 6. Ekspor Peta Kartografi A3 (PDF)
-<!-- Paste screenshot hasil ekspor PDF A3 di bawah ini -->
 <img width="1900" alt="Layout Peta Kartografi A3 PDF" src="<!-- URL_FITUR_PDF -->" />
 
 ### 7. Tentang & Metadata (`/tentang`)
-<!-- Paste screenshot halaman Tentang & Metadata di bawah ini -->
 <img width="1533" height="781" alt="image" src="https://github.com/user-attachments/assets/97168817-c50d-4352-b01c-d8678df8e0a8" />
 
 ---
