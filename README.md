@@ -91,12 +91,13 @@ SHINY FOR PHYTON_V2/
 
 ### A. Mode Desktop
 <!-- Paste screenshot Mode Desktop di bawah ini -->
-<img width="1900" alt="UI Desktop GeoMedis Surabaya" src="<img width="1533" height="731" alt="image" src="https://github.com/user-attachments/assets/cbc7fa3d-7ff6-464f-918e-7cfbd3a8155f" />
->" />
+img width="1533" height="731" alt="image" src="https://github.com/user-attachments/assets/cbc7fa3d-7ff6-464f-918e-7cfbd3a8155f" />
+ />
 
 ### B. Mode Mobile
 <!-- Paste screenshot Mode Mobile di bawah ini -->
-<img width="420" alt="UI Mobile GeoMedis Surabaya" src="<!-- URL_SCREENSHOT_MOBILE -->" />
+<img width="446" height="722" alt="image" src="https://github.com/user-attachments/assets/90109927-6e35-4cb5-b0cb-4d0aec23151d" />
+ />
 
 ---
 
@@ -105,7 +106,11 @@ SHINY FOR PHYTON_V2/
 ### 1. Pilihan Basemap (4 Layer Peta Dasar)
 | **Esri Street Map** | **Esri World Imagery** | **OpenStreetMap** | **OpenTopoMap** |
 |---|---|---|---|
-| <img alt="Esri Street Map" src="<!-- URL_BASEMAP_ESRI_STREET -->" /> | <img alt="Esri World Imagery" src="<!-- URL_BASEMAP_ESRI_IMAGERY -->" /> | <img alt="OpenStreetMap" src="<!-- URL_BASEMAP_OSM -->" /> | <img alt="OpenTopoMap" src="<!-- URL_BASEMAP_OPENTOPO -->" /> |
+| <img width="1533" height="773" alt="image" src="https://github.com/user-attachments/assets/a1b7f311-ba5e-43ee-91b8-45ed49ecb508" />
+ /> | <img width="1532" height="781" alt="image" src="https://github.com/user-attachments/assets/38510f3a-4481-4aca-ad8b-b4df9a40e26b" />
+ /> | <img width="1535" height="777" alt="image" src="https://github.com/user-attachments/assets/8efd0b3d-acb2-4c2d-9336-3615cb5bffc9" />
+ /> |<img width="1533" height="777" alt="image" src="https://github.com/user-attachments/assets/24e51f4f-8332-4fe6-893f-2baeaed4ba72" />
+/> |
 
 ### 2. Rute Layanan Kesehatan & Deteksi Bottleneck Rel KA (`/peta`)
 <!-- Paste screenshot rute OSRM + bottleneck di bawah ini -->
