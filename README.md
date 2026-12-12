@@ -91,13 +91,13 @@ SHINY FOR PHYTON_V2/
 
 ### A. Mode Desktop
 <!-- Paste screenshot Mode Desktop di bawah ini -->
-img width="1533" height="731" alt="image" src="https://github.com/user-attachments/assets/cbc7fa3d-7ff6-464f-918e-7cfbd3a8155f" />
- />
+<img width="1533" height="731" alt="image" src="https://github.com/user-attachments/assets/cbc7fa3d-7ff6-464f-918e-7cfbd3a8155f" />
+
 
 ### B. Mode Mobile
 <!-- Paste screenshot Mode Mobile di bawah ini -->
 <img width="446" height="722" alt="image" src="https://github.com/user-attachments/assets/90109927-6e35-4cb5-b0cb-4d0aec23151d" />
- />
+
 
 ---
 
@@ -106,27 +106,25 @@ img width="1533" height="731" alt="image" src="https://github.com/user-attachmen
 ### 1. Pilihan Basemap (4 Layer Peta Dasar)
 | **Esri Street Map** | **Esri World Imagery** | **OpenStreetMap** | **OpenTopoMap** |
 |---|---|---|---|
-| <img width="1533" height="773" alt="image" src="https://github.com/user-attachments/assets/a1b7f311-ba5e-43ee-91b8-45ed49ecb508" />
- /> | <img width="1532" height="781" alt="image" src="https://github.com/user-attachments/assets/38510f3a-4481-4aca-ad8b-b4df9a40e26b" />
- /> | <img width="1535" height="777" alt="image" src="https://github.com/user-attachments/assets/8efd0b3d-acb2-4c2d-9336-3615cb5bffc9" />
- /> |<img width="1533" height="777" alt="image" src="https://github.com/user-attachments/assets/24e51f4f-8332-4fe6-893f-2baeaed4ba72" />
-/> |
+| <img width="1533" height="773" alt="image" src="https://github.com/user-attachments/assets/a1b7f311-ba5e-43ee-91b8-45ed49ecb508" > | <img width="1532" height="781" alt="image" src="https://github.com/user-attachments/assets/38510f3a-4481-4aca-ad8b-b4df9a40e26b" > | <img width="1535" height="777" alt="image" src="https://github.com/user-attachments/assets/8efd0b3d-acb2-4c2d-9336-3615cb5bffc9" > |<img width="1533" height="777" alt="image" src="https://github.com/user-attachments/assets/24e51f4f-8332-4fe6-893f-2baeaed4ba72" > |
 
-### 2. Rute Layanan Kesehatan & Deteksi Bottleneck Rel KA (`/peta`)
+### 2. Rute Layanan Kesehatan & Deteksi Bottleneck Rel KA 
 <!-- Paste screenshot rute OSRM + bottleneck di bawah ini -->
-<img width="1900" alt="Rute OSRM dan Bottleneck Rel KA" src="<!-- URL_FITUR_RUTE -->" />
+<img width="1535" height="775" alt="image" src="https://github.com/user-attachments/assets/7647d2ee-2885-4587-be4e-aa9b8dc92552" />
+<img width="1532" height="777" alt="image" src="https://github.com/user-attachments/assets/f8b800a1-bc35-4b66-b28f-02718701d6dc" />
+<img width="1535" height="777" alt="image" src="https://github.com/user-attachments/assets/e674b36d-48b2-4806-a482-8ac22789f888" />
 
-### 3. Dashboard Ketimpangan Akses RS (`/dashboard`)
+### 3. Persebaran Layanan
 <!-- Paste screenshot Dashboard di bawah ini -->
-<img width="1900" alt="Dashboard Spatial Disparity" src="<!-- URL_FITUR_DASHBOARD -->" />
+<img width="1533" height="775" alt="image" src="https://github.com/user-attachments/assets/bfcce123-f31b-4649-9a3b-d99515f6e4e0" />
 
-### 4. Katalog 68 Rumah Sakit (`/katalog`)
+### 4. Katalog Rumah Sakit Kementrian Kesehatan RI
 <!-- Paste screenshot Katalog RS di bawah ini -->
-<img width="1900" alt="Katalog Rumah Sakit Surabaya" src="<!-- URL_FITUR_KATALOG -->" />
+<img width="1533" height="778" alt="image" src="https://github.com/user-attachments/assets/5a52c377-a16d-4c01-ba59-2bc3ca4b3814" />
 
-### 5. Layanan OGC WMS / WFS (`/wms-wfs`)
+### 5. Layanan OGC WMS / WFS
 <!-- Paste screenshot halaman WMS/WFS di bawah ini -->
-<img width="1900" alt="Layanan OGC WMS WFS" src="<!-- URL_FITUR_WMS_WFS -->" />
+<img width="1530" height="777" alt="image" src="https://github.com/user-attachments/assets/058858a9-e9b3-4f1c-90c0-31f1ef5acb41" />
 
 ### 6. Ekspor Peta Kartografi A3 (PDF)
 <!-- Paste screenshot hasil ekspor PDF A3 di bawah ini -->
@@ -134,7 +132,7 @@ img width="1533" height="731" alt="image" src="https://github.com/user-attachmen
 
 ### 7. Tentang & Metadata (`/tentang`)
 <!-- Paste screenshot halaman Tentang & Metadata di bawah ini -->
-<img width="1900" alt="Halaman Tentang dan Metadata" src="<!-- URL_FITUR_TENTANG -->" />
+<img width="1533" height="781" alt="image" src="https://github.com/user-attachments/assets/97168817-c50d-4352-b01c-d8678df8e0a8" />
 
 ---
 
@@ -187,11 +185,6 @@ Jalankan langsung melalui skrip utama:
 python "03. SCRIPT\01_Program.py"
 ```
 
-Atau menggunakan CLI **Shiny for Python**:
-
-```powershell
-python -m shiny run app.py
-```
 
 Akses melalui browser di **`http://127.0.0.1:8000`** (`/peta`, `/dashboard`, `/katalog`, `/wms-wfs`, `/tentang`).
 
