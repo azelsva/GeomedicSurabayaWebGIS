@@ -120,10 +120,7 @@ SHINY FOR PHYTON_V2/
 ### 5. Layanan OGC WMS / WFS
 <img width="1530" height="777" alt="image" src="https://github.com/user-attachments/assets/058858a9-e9b3-4f1c-90c0-31f1ef5acb41" />
 
-### 6. Ekspor Peta Kartografi A3 (PDF)
-<img width="1900" alt="Layout Peta Kartografi A3 PDF" src="<!-- URL_FITUR_PDF -->" />
-
-### 7. Tentang & Metadata (`/tentang`)
+### 6. Tentang & Metadata (`/tentang`)
 <img width="1533" height="781" alt="image" src="https://github.com/user-attachments/assets/97168817-c50d-4352-b01c-d8678df8e0a8" />
 
 ---
