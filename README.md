@@ -91,7 +91,8 @@ SHINY FOR PHYTON_V2/
 
 ### A. Mode Desktop
 <!-- Paste screenshot Mode Desktop di bawah ini -->
-<img width="1900" alt="UI Desktop GeoMedis Surabaya" src="<!-- URL_SCREENSHOT_DESKTOP -->" />
+<img width="1900" alt="UI Desktop GeoMedis Surabaya" src="<img width="1533" height="731" alt="image" src="https://github.com/user-attachments/assets/cbc7fa3d-7ff6-464f-918e-7cfbd3a8155f" />
+>" />
 
 ### B. Mode Mobile
 <!-- Paste screenshot Mode Mobile di bawah ini -->
