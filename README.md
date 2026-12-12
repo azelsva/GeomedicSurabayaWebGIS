@@ -174,8 +174,14 @@ Jalankan langsung melalui skrip utama:
 python "03. SCRIPT\01_Program.py"
 ```
 
+Atau jalankan melalui `app.py` menggunakan CLI **Shiny for Python**:
+
+```powershell
+python -m shiny run app.py
+```
 
 Akses melalui browser di **`http://127.0.0.1:8000`** (`/peta`, `/dashboard`, `/katalog`, `/wms-wfs`, `/tentang`).
+
 
 > **Catatan:** Jika PostgreSQL tidak aktif, aplikasi tetap berjalan normal menggunakan data statik di `01. DATA/` sebagai *fallback*.
 
