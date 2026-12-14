@@ -1,3 +1,6 @@
+
+<h1 align="center"><img width="400" height="400" alt="Logo" src="https://github.com/user-attachments/assets/4d0b6337-bb0d-4a6b-a3be-001185edc2e9" /h1>
+
 <h1 align="center">GeoMedis Surabaya</h1>
 
 <p align="center">
