@@ -92,7 +92,9 @@ def get_pg_connection(password_override: str | None = None):
     try:
         import psycopg2  # type: ignore
 
-        pwd = password_override if password_override is not None else os.getenv("PGPASSWORD", "postgres")
+        pwd = password_override if password_override is not None else os.getenv("PGPASSWORD", "")
+        if not pwd:
+            raise RuntimeError("PGPASSWORD belum diatur. Isi .env atau variabel lingkungan sebelum menghubungkan database.")
         return psycopg2.connect(
             host=os.getenv("PGHOST", "localhost"),
             port=os.getenv("PGPORT", "5432"),
@@ -254,7 +256,9 @@ def import_ke_postgis() -> None:
     host = os.getenv("PGHOST", "localhost")
     port = os.getenv("PGPORT", "5432")
     user = os.getenv("PGUSER", "postgres")
-    pwd = os.getenv("PGPASSWORD", "postgres")
+    pwd = os.getenv("PGPASSWORD", "")
+    if not pwd:
+        raise SystemExit("[ERROR] PGPASSWORD belum diatur. Salin .env.example menjadi .env dan isi password PostgreSQL.")
     dbname = os.getenv("PGDATABASE", "geomedis_surabaya")
 
     try:
